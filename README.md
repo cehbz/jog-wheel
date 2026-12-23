@@ -7,7 +7,7 @@ Status: design phase, parts on order. Not built yet.
 ## Direction
 
 - **Feel:** a moderately heavy wheel that coasts, with *adjustable* drag — the inertia is fixed at build time but a tunable eddy-current brake (a conductive disc near an adjustable magnet) sweeps from near-frictionless coast to quick-settle without touching the wheel.
-- **Wheel:** a ~6 cm knurled cylinder, vertical axis. Mass from a thick rim, not a solid billet. Either a detent-free ball-bearing optical encoder (LPD3806-600 class) that doubles as the spindle, or a dedicated two-bearing spindle with a magnetic encoder if the cheap encoder's bearing drag kills the coast.
+- **Wheel:** a ~6 cm knurled cylinder, vertical axis. Mass from a thick rim, or a solid cylinder if one is cheap. Either a detent-free ball-bearing optical encoder (LPD3806-600 class) that doubles as the spindle, or a dedicated two-bearing spindle with a magnetic encoder if the cheap encoder's bearing drag kills the coast.
 - **Brain:** MCU (TBD) reading the quadrature in hardware, presenting as USB HID. Firmware maps angular *velocity* to scrub speed via ramped J-K-L with a sub-threshold deadband, so the coast's exponential tail never drifts the playhead. Rate control, not position control — a free-coasting wheel can't couple position to the timeline.
 
 Open tasks in `TODO.md`.
