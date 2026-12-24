@@ -1,4 +1,8 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = ["hidapi"]
+# ///
 """Diagnostic tool for CH57x-based USB mini keyboards (VID 0x514C, PID 0x8850).
 
 Lists matching HID devices and queries device status via the 0xFB command.
